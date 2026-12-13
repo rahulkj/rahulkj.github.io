@@ -1,6 +1,6 @@
 ---
 title: "What problem does Firn solve? One broker for streams and queues"
-date: 2026-12-13T10:00:00-05:00
+date: 2026-12-13T08:30:00-06:00
 description: "Firn tackles the split between streaming and queue infrastructure — and the security, DLQ, and disaster-recovery glue that usually comes with it"
 featured: true
 draft: false

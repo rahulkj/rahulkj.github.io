@@ -1,6 +1,6 @@
 ---
 title: "Introducing Coffer — an encrypted secrets store you can actually finish reading"
-date: 2026-12-13T10:00:00-05:00
+date: 2026-12-13T08:45:00-06:00
 description: "Coffer is a small Go secrets store with envelope encryption, path-based grants, transit, leases, and an audit log — Vault-like in shape, deliberately smaller in scope"
 featured: true
 draft: false
